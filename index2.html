@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Online Shopping Website</title>
+
+<style>
+    body{
+        font-family: Arial, sans-serif;
+        background:#f4f4f4;
+        margin:0;
+        padding:20px;
+    }
+
+    h1{
+        text-align:center;
+        color:#333;
+    }
+
+    .products{
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+        gap:20px;
+        margin-top:30px;
+    }
+
+    .product{
+        background:white;
+        padding:15px;
+        border-radius:10px;
+        text-align:center;
+        box-shadow:0 2px 8px rgba(0,0,0,0.2);
+    }
+
+    .product img{
+        width:100%;
+        height:220px;
+        object-fit:contain;
+    }
+
+    .product h3{
+        margin:10px 0;
+    }
+
+    .price{
+        color:green;
+        font-size:20px;
+        font-weight:bold;
+    }
+
+    button{
+        background:#007bff;
+        color:white;
+        border:none;
+        padding:10px 15px;
+        border-radius:5px;
+        cursor:pointer;
+    }
+
+    button:hover{
+        background:#0056b3;
+    }
+
+    .cart{
+        margin-top:30px;
+        background:white;
+        padding:20px;
+        border-radius:10px;
+    }
+
+    input{
+        width:100%;
+        padding:10px;
+        margin:10px 0;
+    }
+</style>
+</head>
+
+<body>
+
+<h1>Online Shopping Website</h1>
+
+<div class="products">
+
+    <div class="product">
+        <img src= food.jpg>
+        <h3>Food Mune </h3>
+        <p class="price">₹399</p>
+        <button onclick="addToCart('Food mune')" ><h3>Add to Cart </h3>
+            
+        </button>
+    </div>
+
+    <div class="product">
+        <img src="table.jpg">
+        <h3>online order</h3>
+        <p class="price">₹499</p>
+        <button onclick="addToCart('online Order')"><h3>Add to Cart </h3></a>
+     </button>
+    </div>
+
+    <div class="product">
+        <img src="tarni.jpg" >
+       <h3>contact page</h3>
+        <p>mo=9874563210</p>
+        <p>email=tarnidhruw@gmail.com</p>
+        <p>Address= bhatapara</p>
+        <button><h3> Add to cart</h3>
+        </button>
+    </div>
+
+</div>
+
+<div class="cart">
+    <h2>Cart Items</h2>
+    <ul id="cartList"></ul>
+
+    <h2>table booking</h2>
+
+    <input type="text" placeholder="Enter Your Name">
+    <input type="text" placeholder="Enter phone no">
+    <button><h3> Place Order</h3></a></button>
+</div>
+
+<script>
+    function addToCart(product){
+        let li=document.createElement("li");
+        li.innerText=product + " added to cart";
+        document.getElementById("cartList").appendChild(li);
+    }
+</script>
+
+</body>
+</html>
